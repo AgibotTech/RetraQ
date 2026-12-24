@@ -1,10 +1,13 @@
 # RetraQ: Manifold-Constrained Critic Guidance for Flow Policies in RL
 
+<p align="center">
+  <a href="https://retraq.github.io/"><img src="https://img.shields.io/badge/Project-Page-007ec6?style=plastic" alt="Project page"></a>
+  <a href="https://arxiv.org/abs/2611.32148"><img src="https://img.shields.io/badge/arXiv-2611.32148-b31b1b?style=plastic" alt="arXiv 2611.32148"></a>
+  <a href="#quick-start"><img src="https://img.shields.io/badge/Quick-Start-6a9a12?style=plastic" alt="Quick start"></a>
+  <a href="#citation"><img src="https://img.shields.io/badge/Citation-BibTeX-8064a2?style=plastic" alt="Citation"></a>
+</p>
 
-[![Project page](https://img.shields.io/badge/Project-Page-007ec6?style=plastic)](https://retraq.github.io/)
-[![arXiv 2611.32148](https://img.shields.io/badge/arXiv-2611.32148-b31b1b?style=plastic)](https://arxiv.org/abs/2611.32148)
-[![Quick start](https://img.shields.io/badge/Quick-Start-6a9a12?style=plastic)](#quick-start)
-[![Citation](https://img.shields.io/badge/Citation-BibTeX-8064a2?style=plastic)](#citation)
+![RetraQ overview](teaser.png)
 
 **RetraQ** (Retraction-based Q-guidance) refines actions from a pretrained flow policy while keeping them close to the demonstrations. A critic may predict high values for actions outside the region covered by the data. RetraQ first filters the critic gradient through the Jacobian of the frozen flow's denoising map. It then applies the map itself to bring the updated action back toward the behavior manifold.
 
